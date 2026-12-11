@@ -2,3 +2,8 @@ Flask>=3.1,<4
 Werkzeug>=3.1,<4
 gunicorn>=23,<28
 Pillow>=11,<14
+torch
+transformers>=4.51.0
+accelerate
+safetensors
+huggingface-hub
